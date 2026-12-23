@@ -61,14 +61,9 @@ function Index() {
             Website under construction
           </p>
 
-          <h1 className="rise-in mt-8 w-full text-balance font-display text-[9.5vw] font-bold leading-[1.02] [animation-delay:80ms] sm:text-[min(4.8vw,3.7rem)]">
-            A New Perspective on News and Culture,{" "}
-            <span className="text-primary-bright sm:block">coming soon.</span>
-          </h1>
+          <div className="rise-in mt-6 h-1 w-24 rounded-full bg-primary [animation-delay:160ms]" aria-hidden="true" />
 
-          <div className="rise-in mt-8 h-1 w-24 rounded-full bg-primary [animation-delay:160ms]" aria-hidden="true" />
-
-          <div className="rise-in mt-8 w-full space-y-4 rounded-2xl border border-border bg-card/70 px-5 py-7 text-base leading-relaxed text-pretty text-muted-foreground shadow-soft [animation-delay:240ms] sm:px-10 sm:py-10 sm:text-lg">
+          <div className="rise-in mt-6 w-full space-y-4 rounded-2xl border border-border bg-card/70 px-5 py-7 text-base leading-relaxed text-pretty text-muted-foreground shadow-soft [animation-delay:240ms] sm:px-10 sm:py-10 sm:text-lg">
             {ABOUT.map((line) => (
               <p key={line}>{line}</p>
             ))}
