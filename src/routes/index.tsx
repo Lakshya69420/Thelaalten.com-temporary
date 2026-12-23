@@ -28,11 +28,6 @@ const ABOUT = [
   "From tradition and innovation to art, technology, and lifestyle, we explore what shapes our world.",
 ];
 
-const COMING = [
-  { title: "Breaking news", text: "Important stories as they happen, reported quickly and clearly." },
-  { title: "In-depth coverage", text: "The context and analysis that take you beyond the headlines." },
-  { title: "Live broadcasts", text: "News bulletins and programmes to watch wherever you are." },
-];
 
 function Index() {
   return (
@@ -63,7 +58,7 @@ function Index() {
 
           <div className="rise-in mt-6 h-1 w-24 rounded-full bg-primary [animation-delay:160ms]" aria-hidden="true" />
 
-          <div className="rise-in mt-6 w-full space-y-4 rounded-2xl border border-border bg-card/70 px-5 py-7 text-base leading-relaxed text-pretty text-muted-foreground shadow-soft [animation-delay:240ms] sm:px-10 sm:py-10 sm:text-lg">
+          <div className="rise-in mt-6 w-full space-y-4 rounded-2xl border border-border bg-card/70 px-5 py-7 text-lg leading-relaxed text-pretty text-muted-foreground shadow-soft [animation-delay:240ms] sm:px-10 sm:py-10 sm:text-xl lg:text-2xl lg:leading-relaxed">
             {ABOUT.map((line) => (
               <p key={line}>{line}</p>
             ))}
@@ -78,30 +73,6 @@ function Index() {
           >
             <div className="progress-stripes h-full w-full rounded-full" />
           </div>
-
-          <section aria-labelledby="coming-heading" className="rise-in mt-12 w-full [animation-delay:400ms] sm:mt-16">
-            <div className="flex items-center gap-4">
-              <span className="h-px flex-1 bg-border" aria-hidden="true" />
-              <h2
-                id="coming-heading"
-                className="text-xs font-bold uppercase tracking-[0.25em] text-primary-bright sm:text-sm"
-              >
-                What to expect
-              </h2>
-              <span className="h-px flex-1 bg-border" aria-hidden="true" />
-            </div>
-            <ul className="mt-8 grid gap-5 sm:grid-cols-3 sm:gap-6">
-              {COMING.map((item) => (
-                <li
-                  key={item.title}
-                  className="lift-card rounded-2xl border border-border border-t-primary bg-card/70 px-6 py-7 [border-top-width:3px]"
-                >
-                  <h3 className="font-display text-2xl font-bold">{item.title}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground sm:text-base">{item.text}</p>
-                </li>
-              ))}
-            </ul>
-          </section>
         </div>
       </main>
     </div>
