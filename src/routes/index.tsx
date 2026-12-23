@@ -50,15 +50,15 @@ function Index() {
       </header>
 
       <main className="page-glow flex flex-1 flex-col">
-        <div className="mx-auto flex w-full max-w-6xl flex-1 flex-col items-center justify-start px-4 pb-8 pt-6 text-center sm:px-8 sm:pb-10 sm:pt-8">
+        <div className="mx-auto flex w-full max-w-6xl flex-1 flex-col items-center justify-start px-4 pb-8 pt-2 text-center sm:px-8 sm:pb-10 sm:pt-4">
           <p className="rise-in inline-flex items-center gap-3 rounded-full bg-primary px-5 py-2 text-xs font-bold uppercase tracking-[0.2em] text-primary-foreground shadow-glow sm:text-sm">
             <span className="live-dot size-2 rounded-full bg-primary-foreground" aria-hidden="true" />
             Website under construction
           </p>
 
-          <div className="rise-in mt-6 h-1 w-24 rounded-full bg-primary [animation-delay:160ms]" aria-hidden="true" />
+          <div className="rise-in mt-4 h-1 w-24 rounded-full bg-primary [animation-delay:160ms]" aria-hidden="true" />
 
-          <div className="rise-in mt-6 w-full space-y-4 rounded-2xl border border-border bg-card/70 px-5 py-7 text-lg leading-relaxed text-pretty text-muted-foreground shadow-soft [animation-delay:240ms] sm:px-10 sm:py-10 sm:text-xl lg:text-2xl lg:leading-relaxed">
+          <div className="rise-in mt-4 w-full space-y-4 rounded-2xl border border-border bg-card/70 px-5 py-7 text-lg leading-relaxed text-pretty text-muted-foreground shadow-soft [animation-delay:240ms] sm:px-10 sm:py-10 sm:text-xl lg:text-2xl lg:leading-relaxed">
             {ABOUT.map((line) => (
               <p key={line}>{line}</p>
             ))}
@@ -68,7 +68,7 @@ function Index() {
           </div>
 
           <div
-            className="rise-in mt-10 h-2 w-full overflow-hidden rounded-full bg-secondary [animation-delay:320ms]"
+            className="rise-in mt-8 h-2 w-full overflow-hidden rounded-full bg-secondary [animation-delay:320ms]"
             aria-hidden="true"
           >
             <div className="progress-stripes h-full w-full rounded-full" />
