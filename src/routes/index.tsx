@@ -23,7 +23,7 @@ export const Route = createFileRoute("/")({
 });
 
 const ABOUT = [
-  "LAALTEN is a platform dedicated to celebrating culture, artistic expression, and meaningful storytelling.",
+  "TheLaalten.com is a platform dedicated to celebrating culture, artistic expression, and meaningful storytelling.",
   "We bring you the latest news, insightful analysis, and stories that inspire and connect.",
   "From tradition and innovation to art, technology, and lifestyle, we explore what shapes our world.",
 ];
