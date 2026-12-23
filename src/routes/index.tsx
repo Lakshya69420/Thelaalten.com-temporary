@@ -40,7 +40,7 @@ function Index() {
             width={1774}
             height={887}
             fetchPriority="high"
-            className="h-24 w-auto self-start sm:h-40"
+            className="h-28 w-auto self-start sm:h-48"
           />
           <div className="flex min-w-0 items-center justify-end gap-6 sm:gap-10">
             <NepalClock />
