@@ -33,16 +33,16 @@ function Index() {
   return (
     <div className="flex min-h-dvh flex-col bg-background text-foreground">
       <header className="border-b-4 border-primary bg-strip text-strip-foreground">
-        <div className="mx-auto grid h-16 w-full max-w-6xl grid-cols-[auto_minmax(0,1fr)] items-center gap-3 px-4 py-0 sm:h-28 sm:px-8">
+        <div className="mx-auto grid w-full max-w-6xl grid-cols-[auto_minmax(0,1fr)] items-start gap-3 px-4 py-0 sm:px-8">
           <img
             src={logo}
             alt="TheLaalten — Beyond the Headlines"
             width={1774}
             height={887}
             fetchPriority="high"
-            className="h-28 w-auto self-start sm:h-48"
+            className="h-20 w-auto sm:h-32"
           />
-          <div className="flex min-w-0 items-center justify-end gap-6 sm:gap-10">
+          <div className="flex min-w-0 items-start justify-end gap-3 sm:gap-5">
             <NepalClock />
             <NepalFlag className="h-7 w-auto shrink-0 sm:h-10" />
           </div>
