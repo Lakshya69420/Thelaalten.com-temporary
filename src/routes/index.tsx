@@ -62,7 +62,7 @@ function Index() {
           </p>
 
           <h1 className="rise-in mt-8 w-full text-balance font-display text-[9.5vw] font-bold leading-[1.02] [animation-delay:80ms] sm:text-[min(4.8vw,3.7rem)]">
-            TheLaalten.com is a news broadcasting platform,{" "}
+            A New Perspective on News and Culture,{" "}
             <span className="text-primary-bright sm:block">coming soon.</span>
           </h1>
 
